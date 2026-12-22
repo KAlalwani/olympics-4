@@ -9,7 +9,7 @@ def home(request):
 
 def all_zaids(request):
     zaids = Zaid.objects.all()
-    return render(request, 'all-zaids.html',{'all_zaids':zaids})
+    return render(request, 'all_zaids.html',{'all_zaids':zaids})
 
 
 
