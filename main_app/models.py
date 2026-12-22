@@ -7,4 +7,8 @@ class Zaid(models.Model):
     zaid_image = models.TextField()
     is_public = models.BooleanField(default = True)
 
-    
+    def __str__(self):
+        return self.name
+
+    class Meta:
+        db_table= 'zaid'
